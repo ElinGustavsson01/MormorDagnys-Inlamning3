@@ -1,0 +1,1 @@
+Host=localhost;Port=5432;Database=mormor_dagnys;Username=postgres;Password=BYT_TILL_DITT_LOSENORD
